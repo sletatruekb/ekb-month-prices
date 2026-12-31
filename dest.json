@@ -79,20 +79,19 @@
   "url": "https://ekb.sletat.ru/goryashchie-tury-ekaterinburg/goryashchie-tury-na-maldivy-iz-ekaterinburga/",
   "id": "732",
   "months": {
-   "1": "https://ekb.sletat.ru/goryashchie-tury-ekaterinburg/tury-na-maldivy-iz-ekaterinburga-2/tury-na-maldivy-v-yanvare/",
-   "2": "https://ekb.sletat.ru/goryashchie-tury-ekaterinburg/tury-na-maldivy-iz-ekaterinburga-2/tury-na-maldivy-v-fevrale/",
-   "3": "https://ekb.sletat.ru/goryashchie-tury-ekaterinburg/tury-na-maldivy-iz-ekaterinburga-2/tury-na-maldivy-v-marte/",
-   "4": "https://ekb.sletat.ru/goryashchie-tury-ekaterinburg/tury-na-maldivy-iz-ekaterinburga-2/tury-na-maldivy-v-aprele/",
-   "5": "https://ekb.sletat.ru/goryashchie-tury-ekaterinburg/tury-na-maldivy-iz-ekaterinburga-2/tury-na-maldivy-v-mae/",
-   "6": "https://ekb.sletat.ru/goryashchie-tury-ekaterinburg/tury-na-maldivy-iz-ekaterinburga-2/tury-na-maldivy-v-iyune/",
-   "7": "https://ekb.sletat.ru/goryashchie-tury-ekaterinburg/tury-na-maldivy-iz-ekaterinburga-2/tury-na-maldivy-v-iyule/",
    "8": "https://ekb.sletat.ru/goryashchie-tury-ekaterinburg/tury-na-maldivy-iz-ekaterinburga-2/tury-na-maldivy-v-avguste/",
-   "9": "https://ekb.sletat.ru/goryashchie-tury-ekaterinburg/tury-na-maldivy-iz-ekaterinburga-2/tury-na-maldivy-v-sentyabre/",
+   "1": "https://ekb.sletat.ru/goryashchie-tury-ekaterinburg/tury-na-maldivy-iz-ekaterinburga-2/tury-na-maldivy-v-yanvare/",
+   "12": "https://ekb.sletat.ru/goryashchie-tury-ekaterinburg/tury-na-maldivy-iz-ekaterinburga-2/tury-na-maldivy-v-dekabre/",
+   "3": "https://ekb.sletat.ru/goryashchie-tury-ekaterinburg/tury-na-maldivy-iz-ekaterinburga-2/tury-na-maldivy-v-marte/",
+   "5": "https://ekb.sletat.ru/goryashchie-tury-ekaterinburg/tury-na-maldivy-iz-ekaterinburga-2/tury-na-maldivy-v-mae/",
    "10": "https://ekb.sletat.ru/goryashchie-tury-ekaterinburg/tury-na-maldivy-iz-ekaterinburga-2/tury-na-maldivy-v-oktyabre/",
+   "9": "https://ekb.sletat.ru/goryashchie-tury-ekaterinburg/tury-na-maldivy-iz-ekaterinburga-2/tury-na-maldivy-v-sentyabre/",
+   "4": "https://ekb.sletat.ru/goryashchie-tury-ekaterinburg/tury-na-maldivy-iz-ekaterinburga-2/tury-na-maldivy-v-aprele/",
+   "7": "https://ekb.sletat.ru/goryashchie-tury-ekaterinburg/tury-na-maldivy-iz-ekaterinburga-2/tury-na-maldivy-v-iyule/",
    "11": "https://ekb.sletat.ru/goryashchie-tury-ekaterinburg/tury-na-maldivy-iz-ekaterinburga-2/tury-na-maldivy-v-noyabre/",
-   "12": "https://ekb.sletat.ru/goryashchie-tury-ekaterinburg/tury-na-maldivy-iz-ekaterinburga-2/tury-na-maldivy-v-dekabre/"
-  },
-  "block": "ekb-links"
+   "6": "https://ekb.sletat.ru/goryashchie-tury-ekaterinburg/tury-na-maldivy-iz-ekaterinburga-2/tury-na-maldivy-v-iyune/",
+   "2": "https://ekb.sletat.ru/goryashchie-tury-ekaterinburg/tury-na-maldivy-iz-ekaterinburga-2/tury-na-maldivy-v-fevrale/"
+  }
  },
  "lk": {
   "url": "https://ekb.sletat.ru/goryashchie-tury-ekaterinburg/goryashchie-tury-na-shri-lanku-iz-ekaterinburga/",
@@ -200,5 +199,18 @@
    "1": "https://ekb.sletat.ru/goryashchie-tury-ekaterinburg/tury-po-rossii-iz-ekaterinburga/goryashchie-tury-v-sochi-iz-ekaterinburga/tury-v-sochi-v-yanvare/"
   },
   "block": "-"
+ },
+ "tn": {
+  "url": "https://ekb.sletat.ru/goryashchie-tury-ekaterinburg/tury-v-tunis-iz-ekaterinburga/",
+  "id": "1150",
+  "months": {
+   "9": "https://ekb.sletat.ru/goryashchie-tury-ekaterinburg/tury-v-tunis-iz-ekaterinburga/tury-v-tunis-v-sentyabre-iz-ekaterinburga/",
+   "4": "https://ekb.sletat.ru/goryashchie-tury-ekaterinburg/tury-v-tunis-iz-ekaterinburga/tury-v-tunis-v-aprele-iz-ekaterinburga/",
+   "7": "https://ekb.sletat.ru/goryashchie-tury-ekaterinburg/tury-v-tunis-iz-ekaterinburga/tury-v-tunis-v-iyule-iz-ekaterinburga/",
+   "8": "https://ekb.sletat.ru/goryashchie-tury-ekaterinburg/tury-v-tunis-iz-ekaterinburga/tury-v-tunis-v-avguste-iz-ekaterinburga/",
+   "5": "https://ekb.sletat.ru/goryashchie-tury-ekaterinburg/tury-v-tunis-iz-ekaterinburga/tury-v-tunis-v-mae-iz-ekaterinburga/",
+   "10": "https://ekb.sletat.ru/goryashchie-tury-ekaterinburg/tury-v-tunis-iz-ekaterinburga/tury-v-tunis-v-oktyabre-iz-ekaterinburga/",
+   "6": "https://ekb.sletat.ru/goryashchie-tury-ekaterinburg/tury-v-tunis-iz-ekaterinburga/tury-v-tunis-v-iyune-iz-ekaterinburga/"
+  }
  }
 }
